@@ -11,8 +11,10 @@ The robot scans a line in front of it and saves it in an array so that it can be
 **June 10th** - The whole group got together in a zoom call and we discussed how we are going to equally separate the work so that everyone is equally contributing to the team, we discussed the idea of everyone putting in their thoughts of how we are going to run the robot and what the code would look like. Then had got one person that is confident in coding/main coder to put some code together and it seems to work correctly. It is having some trouble but heading the right direction in what we want our robot to do, we will all have a go at trying to see how we can tweak and shape the code into what we want it to do. Thanks to Suveesthiga Sathiyaseelan for hosting the call for today. By the next call we hope to have done everything listed below.
 Some of the drafts for Core that we came up with:
 **Final Core**
+
 We chose this as our core as we realized, we can make it work for Completion by making couple of adjustments. 
-#include "robot.hpp"
+
+`#include "robot.hpp"
 
 int whiteDir(int* imageStrip){ // -1 for not found, 0 for left, 1 for right, 2 for already centered
 	int whiteStart = -1;
@@ -86,7 +88,7 @@ int main(){
 		usleep(10);
   } //while
 
-} // main
+} // main `
 
 
 Things that we wanted done
