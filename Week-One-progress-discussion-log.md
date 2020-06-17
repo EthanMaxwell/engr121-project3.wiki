@@ -1,20 +1,24 @@
 # Week one progress
 
-**June 5th**-Make sure everyone can run the program on their computer. Ethan and Suvee have got their setup and are awaiting the others to see if they have done theirs and to see if they need help.
+**June 5th**
+
+Make sure everyone can run the program on their computer. Ethan and Suvee have got their setup and are awaiting the others to see if they have done theirs and to see if they need help.
 
 We got as many group members as we could together to get the planning done, unfortunately it wasn&#39;t the whole group, but we still managed to set ourselves milestones and complete the plan. We also got our GitHub fully setup, so we can move forward with the project.
 
-Plan for how core code will work:
+# Plan for how core code will work:
 
 The robot scans a line in front of it and saves it in an array so that it can be used later. If the pixel has high levels of color it will be considered white and part of the line. This should give us an array that tells us where the line is. We then need to make it detect if the white pixels are in the middle and adjust the speed of each wheel of the robot accordingly so that it stays on the line. To extend this to the completion all we need to do is make sure that the robot only detects the first white from the side, and it turns around if no line is found!
 
-**June 10th** - The whole group got together in a zoom call and we discussed how we are going to equally separate the work so that everyone is equally contributing to the team, we discussed the idea of everyone putting in their thoughts of how we are going to run the robot and what the code would look like. Then had got one person that is confident in coding/main coder to put some code together and it seems to work correctly. It is having some trouble but heading the right direction in what we want our robot to do, we will all have a go at trying to see how we can tweak and shape the code into what we want it to do. Thanks to Suveesthiga Sathiyaseelan for hosting the call for today. By the next call we hope to have done everything listed below.
-Some of the drafts for Core that we came up with:
-**Final Core**
+**June 10th** 
+The whole group got together in a zoom call and we discussed how we are going to equally separate the work so that everyone is equally contributing to the team, we discussed the idea of everyone putting in their thoughts of how we are going to run the robot and what the code would look like. Then had got one person that is confident in coding/main coder to put some code together and it seems to work correctly. It is having some trouble but heading the right direction in what we want our robot to do, we will all have a go at trying to see how we can tweak and shape the code into what we want it to do. Thanks to Suveesthiga Sathiyaseelan for hosting the call for today. By the next call we hope to have done everything listed below.
+
+# Some of the Draft Codes for Core:
+## Final Core Code
 
 We chose this as our core as we realized, we can make it work for Completion by making couple of adjustments. 
 
-`#include "robot.hpp"
+```#include "robot.hpp"
 
 int whiteDir(int* imageStrip){ // -1 for not found, 0 for left, 1 for right, 2 for already centered
 	int whiteStart = -1;
@@ -88,10 +92,11 @@ int main(){
 		usleep(10);
   } //while
 
-} // main `
+} // main 
+```
 
 
-Things that we wanted done
+### Things that we wanted done
 
 - **Commenting on Code**
 - **Making sure individual logs are up to date and updated**
