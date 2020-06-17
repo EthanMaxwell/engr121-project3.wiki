@@ -47,6 +47,7 @@ Github: [https://github.com/EthanMaxwell/engr121-project3](https://github.com/Et
       - Change the Include and Lib directory to where ever you saved your SMFL. NOTE - if you saved it in window directory 
         under folder "SFML" you don't need to change the directory
       - If you are running C++ in Geany, then go to Build --> Set Build Commands and instead of make enter mingw32-make
+
         <img width="362" alt="2020-06-17 (19)" src="https://user-images.githubusercontent.com/66412829/84869282-eed7e080-b0d1-11ea-86ac-f60e05461232.png">    
  5. Go to bin folder in the SFML and copy everything in that folder and paste it to both AVC_Robot and AVC_server folder
  6. Download the file "**NEED to ADD NAME**" from this GitHub repository and save it in AVC_Robot folder and rename it 
