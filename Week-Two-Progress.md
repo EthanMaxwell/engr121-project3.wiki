@@ -141,3 +141,5 @@ From the above pictures, you can see that robot goes into these parts of the maz
 * Fix the challenge code so that it can work for any maze
 * Have one version of code that works for all 3 parts --> combine the challenge code into the main code
 
+## June 18th
+Challenge code has been combined with the main code. As, of right now we have one code which works very well with all the original mazes of core, completion and challenge. Conducted testing with the new Maze, but it still ran into the same problem at the last turning point. But after having discussion with Ethan, I think the gap at the last turning point was too narrow. I believe it's a structural mistake, by reducing the size by 15 pixel, the robot was able to turn that point and reach the flag. I believe it would be good to conduct at least one more test with the new maze.
