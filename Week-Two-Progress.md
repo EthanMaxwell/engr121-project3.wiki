@@ -25,7 +25,8 @@ From the above pictures, you can see that robot goes into these parts of the maz
 
 <img width="451" alt="2020-06-17 (14)" src="https://user-images.githubusercontent.com/66412829/84846627-50348b00-b0a3-11ea-9634-abb053d4e062.png">
 
-**Things we need to:**
+**Need to Fix:**
 
-* Have one version of code that works for all 3 parts 
 * Fix the challenge code so that it can work for any maze
+* Have one version of code that works for all 3 parts --> combine the challenge code into the main code
+
