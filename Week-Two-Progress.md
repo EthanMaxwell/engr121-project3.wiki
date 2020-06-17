@@ -1,6 +1,6 @@
 **June 17th**
 
-At the moment we have a working code for the challenge maze. Basic concept of the challenge code, is that it works by following the red wall. Robot will follow red wall until it sees another red wall within 50 pixels, when it does it will follow the new red wall. This works well with the given challenge maze. However, when we change the structure of the maze there were problems.
+At the moment we have a working code for the challenge maze. However, it only works for challenge. Basic concept of the challenge code, is that it works by following the red wall. Robot will follow red wall until it sees another red wall within 50 pixels, when it does it will follow the new red wall. This works well with the given challenge maze. However, when we change the structure of the maze there were problems.
 
 **New Maze**
 
@@ -14,5 +14,7 @@ From the above pictures, you can see that robot goes into these parts of the maz
 
 <img width="451" alt="2020-06-17 (14)" src="https://user-images.githubusercontent.com/66412829/84846627-50348b00-b0a3-11ea-9634-abb053d4e062.png">
 
+**Things we need to:**
 
-
+* Have one version of code that works for all 3 parts 
+* Fix the challenge code so that it can work for any maze
