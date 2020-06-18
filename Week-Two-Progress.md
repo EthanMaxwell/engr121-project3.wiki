@@ -196,3 +196,28 @@ Code seems to work quite well, however robot does not take the direct route to t
 ## Things to do:
 * Refine the code
 * Have a meeting to finalize everything
+
+## Other Issues 
+
+Our robot was keep flashing when we ran the program, so we just added drawRobot(); in the drawAll() method of server3.cpp, that seem to fix the issue.
+
+## Server3.cpp Code
+
+```
+int drawAll(){
+	globalWindow.clear();
+	cameraWindow.clear();
+    drawMaze(); // draw without robot
+    drawRobot(); //we just added this in
+	globalWindow.display();
+    getCameraView(); // get camera view
+	drawRobot();
+	globalWindow.display(); // draw with robot
+    cameraWindow.display();	
+    return 1;
+```
+
+## Final Meeting 
+
+We went over and finalized our code. We do have a spike in commit today but that is mainly due to us deleting stuff from the repository as we only wanted to have robot.cpp and README file in there. We have managed get all 3 part of the code done and met all the deadline we set for ourselves.
+
