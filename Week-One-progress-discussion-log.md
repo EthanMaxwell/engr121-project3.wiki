@@ -120,15 +120,13 @@ So, we are achieving our planned milestones and are well on track to complete th
 
  
 
-Things that we wanted done   
+### Things that we wanted done
 
-Completing Challenge by 18 June.  
-
-Making sure individual logs are up to date and updated still 
-
-Clear communication on what we are doing and what is needed to be done next 
-
-Making sure that everyone is doing something that will help benefit the team and make it so that everyone is helping so that we can get the result we want at the  
+- **Commenting on Code**
+- **Completing Challenge by 18 June.  **
+- **Making sure individual logs are up to date and updated still **
+- **Clear communication on what we are doing and what is needed to be done next**
+- **Making sure that everyone is doing something that will help benefit the team and make it so that everyone is helping so that we can get the result we want at the **
 
 
 ## Draft of combined Core and Completion Code
