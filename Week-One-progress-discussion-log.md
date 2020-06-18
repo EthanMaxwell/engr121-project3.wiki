@@ -112,9 +112,23 @@ The core robot follows a smooth pathing on top of the white line keeping the cen
 
 **June 11****th****, are on track according to our plan?**
 
-The code that we have constructed is now able to do completion track now after only a couple of refinements and bug fixes. It also has comments on it now. The code could be better, but it does follow the line closely and I&#39;m satisfied with it personally. Like we wanted we have managed to communicate as a group and produce the core and completion code by the end of June 11th. We also have managed to keep a record of much of our achievements on this document as well.
+Everything is going according to the plan we made if we keep at this pace everything will entirely on time, and everything is going to be done by June 19th where the final check-ups will be finished, and we can polish our project to the standard that we want it at.   
 
-So, we are achieving our planned milestones and are well on track to complete the project in a week&#39;s time.
+The code that we have constructed is now able to do completion track now after only a couple of refinements and bug fixes. It also has been commented on now. The code could be better, but it does follow the line firmly, and I'm satisfied with it personally. As we wanted, we have managed to communicate as a group and produce the core and completion code by the end of June 11th. We also have managed to keep a record of much of our achievements on this document as well.   
+
+So, we are achieving our planned milestones and are well on track to complete the project in a week. 
+
+ 
+
+Things that we wanted done   
+
+Completing Challenge by 18 June.  
+
+Making sure individual logs are up to date and updated still 
+
+Clear communication on what we are doing and what is needed to be done next 
+
+Making sure that everyone is doing something that will help benefit the team and make it so that everyone is helping so that we can get the result we want at the  
 
 
 ## Draft of combined Core and Completion Code
