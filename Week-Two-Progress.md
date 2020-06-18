@@ -124,7 +124,7 @@ int main(){
 ```
 # Test to see if the Robot can find the flag in any maze 
 ## Test 1 of Challenge Code
-**New Maze**
+**New Maze 1**
 
 <img width="445" alt="2020-06-17 (11)" src="https://user-images.githubusercontent.com/66412829/84845639-342fea00-b0a1-11ea-9100-6e097dd0c70d.png">
 
@@ -142,4 +142,13 @@ From the above pictures, you can see that robot goes into these parts of the maz
 * Have one version of code that works for all 3 parts --> combine the challenge code into the main code
 
 ## June 18th
-Challenge code has been combined with the main code. As, of right now we have one code which works very well with all the original mazes of core, completion and challenge. Conducted testing with the new Maze, but it still ran into the same problem at the last turning point. But after having discussion with Ethan and also analyzing the program, I realized that the robot does try to make a right turn but then turn left. I think this is due to the gap at the last turning point being too narrow. I believe it's a structural mistake, by reducing the height of that wall by 10 pixel, the robot was able to turn that point and reach the flag. I believe it would be good to conduct at least one more test with a different maze.
+Challenge code has been combined with the main code. As, of right now we have one code which works very well with all the original mazes of core, completion and challenge. Conducted testing with the new Maze 1, but it still ran into the same problem at the last turning point. But after having discussion with Ethan and also analyzing the program, I realized that the robot does try to make a right turn but then turn left. I think this is due to the gap at the last turning point being too narrow. I believe it's a structural mistake, by reducing the height of that wall by 10 pixel, the robot was able to turn that point and reach the flag. I believe it would be good to conduct at least one more test with a different maze.
+
+## Test 2 of Challenge Code
+**New Maze 2**
+
+<img width="451" alt="2020-06-18 (2)" src="https://user-images.githubusercontent.com/66412829/84964121-5ab45a80-b15f-11ea-85b3-8f5f8ba68a27.png">
+
+**Observation**
+
+Code seems to work quite well, however robot does not take the direct route to the flag, but it's mainly due to the code using red wall as the guide. However, from the testing it does always seem to find the flag.
