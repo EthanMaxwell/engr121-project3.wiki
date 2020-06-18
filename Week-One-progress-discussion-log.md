@@ -230,7 +230,7 @@ int main(){
 
 **June 13th** 
 
-Testing of the competition robot has been completed and some concerns have been found to do with the completion course that will be sure to be fixed as soon as possible.
+Finished testing of the core robot and everything works smoothly and there are no errors to do with that maze, also finished testing of the completion robot there are some errors to do with the near the end part of the maze that needs to be fixed but it will be fixed before we start the challenge code. 
 
 **June 14th**
 
