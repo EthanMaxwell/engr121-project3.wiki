@@ -124,6 +124,13 @@ int main(){
 ```
 # Test to see if the Robot can find the flag in any maze 
 ## Test 1 of Challenge Code
+
+**Original Maze**
+
+After testing the challenge robot five times in the challenge course, we know that this was the path that the robot took every time...
+
+The robot took a steady path through the maze following where the maze was taking it the robot did not run into any walls and was taking a steady path down after taking the first right turn it keeps going down the maze keeping a steady path when it reaches the end of it, it turns right then goes straight and makes another right going up the maze then makes a left and then another left. Everything is smooth and perfect so far it goes straight down and makes a u turn at the end and goes through the gap and down towards and flag and then goes on a straight path to the flag.
+
 **New Maze 1**
 ```
 size,900,700
