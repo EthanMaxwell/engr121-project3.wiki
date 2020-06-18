@@ -110,6 +110,7 @@ The core robot follows a smooth pathing on top of the white line keeping the cen
 - **Keeping this group progress log updated with anything that would benefit the entire group (major code breakthroughs, any 1 on 1 meetings to help fix anything etc.)**
 
 
+
 **June 11****th****, are on track according to our plan?**
 
 Everything is going according to the plan we made if we keep at this pace everything will entirely on time, and everything is going to be done by June 19th where the final check-ups will be finished, and we can polish our project to the standard that we want it at.   
