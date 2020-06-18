@@ -152,3 +152,7 @@ Challenge code has been combined with the main code. As, of right now we have on
 **Observation**
 
 Code seems to work quite well, however robot does not take the direct route to the flag, but it's mainly due to the code using red wall as the guide. However, from the testing it does always seem to find the flag.
+
+## Things to do:
+* Refine the code
+* Have a meeting to finalize everything
