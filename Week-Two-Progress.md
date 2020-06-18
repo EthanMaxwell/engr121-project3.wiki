@@ -219,5 +219,5 @@ int drawAll(){
 
 ## Final Meeting 
 
-We went over and finalized our code. We do have a spike in commit today but that is mainly due to us deleting stuff from the repository as we only wanted to have robot.cpp and README file in there. We have managed get all 3 part of the code done and met all the deadline we set for ourselves.
+We went over and finalized our code as well as reviewing everything on the GitHub repository to ensure that we have everything up and completed on it and we are all happy with it. We do have a spike in commits today but that is mainly due to us deleting stuff from the repository as we only wanted to have robot.cpp and README file in there. After us all deliberating over the testing and functionality of the code we have decided that it very good and we are satisfied to hand it in. We have managed get all 3 part of the code done and met all the deadline we set for ourselves.
 
