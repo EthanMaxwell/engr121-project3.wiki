@@ -112,7 +112,7 @@ The code that we have constructed is now able to do completion track now after o
 So, we are achieving our planned milestones and are well on track to complete the project in a week&#39;s time.
 
 
-## Draft of combined Completion and Core Code
+## Draft of combined Core and Completion Code
 
 ```
   
@@ -207,7 +207,8 @@ int main(){
 		std::cout<<" vLeft="<<vLeft<<"  vRight="<<vRight<<std::endl;
   } //while
 
-} // main ```
+} // main 
+```
 
 **June 13th** 
 
