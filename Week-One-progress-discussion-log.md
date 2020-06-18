@@ -111,11 +111,8 @@ The code that we have constructed is now able to do completion track now after o
 
 So, we are achieving our planned milestones and are well on track to complete the project in a week&#39;s time.
 
-**June 13th** 
 
-Testing of the competition robot has been completed and some concerns have been found to do with the completion course that will be sure to be fixed as soon as possible.  
-
-## Finalized Draft of combined Completion and Core Code
+## Draft of combined Completion and Core Code
 
 ```
   
@@ -211,3 +208,7 @@ int main(){
   } //while
 
 } // main ```
+
+**June 13th** 
+
+Testing of the competition robot has been completed and some concerns have been found to do with the completion course that will be sure to be fixed as soon as possible.  
