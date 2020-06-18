@@ -125,7 +125,23 @@ int main(){
 # Test to see if the Robot can find the flag in any maze 
 ## Test 1 of Challenge Code
 **New Maze 1**
-
+```
+size,900,700
+back,grass-texture.png
+curve,255,255,255,10,100,200,100
+wall,255,0,0,150,25,875,25
+wall,255,0,0,875,24,875,675
+wall,255,0,0,875,675,180,675
+wall,255,0,0,25,175,426,175 
+wall,255,0,0,425,175,425,375
+wall,255,0,0,25,525,25,175
+wall,255,0,0,180,675,180,305
+wall,255,0,0,426,255,600,255
+wall,255,0,0,600,255,600,525
+wall,255,0,0,750,25,750,500
+wall,255,0,0,300,675,300,500
+image,50,550,finish.png
+```
 <img width="445" alt="2020-06-17 (11)" src="https://user-images.githubusercontent.com/66412829/84845639-342fea00-b0a1-11ea-9100-6e097dd0c70d.png">
 
 **Problem:** Problem was that since the robot was following the red wall, it follows the first red wall that comes into it's camera view and then when it comes in site of another red wall, it starts following the new one. This was one of the issue as when there are multiple random walls in the maze and in a sense not joined together as original maze was. The robot seem to keep changing the wall it follows, hence started to go around in a loop until it became stuck. This was not a problem with original maze as it was structured in a way it essentially guided the robot to the flag.
@@ -146,6 +162,23 @@ Challenge code has been combined with the main code. As, of right now we have on
 
 ## Test 2 of Challenge Code
 **New Maze 2**
+
+```size,900,700
+back,grass-texture.png
+curve,255,255,255,10,100,200,100
+wall,255,0,0,150,25,875,25
+wall,255,0,0,875,24,875,675 
+wall,255,0,0,875,675,25,675 
+wall,255,0,0,25,400,700,400
+wall,255,0,0,250,25,250,175 
+wall,255,0,0,250,300,250,400 
+wall,255,0,0,450,150,450,300 
+wall,255,0,0,600,200,875,200 
+wall,255,0,0,450,300,450,500 
+wall,255,0,0,440,500,700,500 
+wall,255,0,0,250,675,250,550 
+image,50,550,finish.png 
+```
 
 <img width="451" alt="2020-06-18 (2)" src="https://user-images.githubusercontent.com/66412829/84964121-5ab45a80-b15f-11ea-85b3-8f5f8ba68a27.png">
 
