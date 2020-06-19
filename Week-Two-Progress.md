@@ -221,3 +221,13 @@ int drawAll(){
 
 We went over and finalized our code as well as reviewing everything on the GitHub repository to ensure that we have everything up and completed on it and we are all happy with it. We do have a spike in commits today but that is mainly due to us deleting stuff from the repository as we only wanted to have robot.cpp and README file in there. After us all deliberating over the testing and functionality of the code we have decided that it very good and we are satisfied to hand it in. We have managed get all 3 part of the code done and met all the deadline we set for ourselves.
 
+# June 19th
+
+We didn't realize that we had to do the following things:
+- In instructions include how to set up MinGW compiler
+- Upload all the files require to make the robot run
+Now the instructions has been updated, and we also decided to upload our version of AVC_Win10.zip folder which contains our code "robot.cpp". In instructions, we explained the 2 method of going about getting this program to run.
+1. Our original which is to download the AVC_Win10.zip file from the website and so on.
+2. Download the zip file from our GitHub repository. 
+The instructions has been updated, so you can follow either one of the method.
+This has caused our commits in the past day to jump. But now we have completed all the required element.
