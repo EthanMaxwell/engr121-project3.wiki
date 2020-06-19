@@ -230,4 +230,4 @@ Now the instructions has been updated, and we also decided to upload our version
 1. Our original which is to download the AVC_Win10.zip file from the website and so on.
 2. Download the zip file from our GitHub repository. 
 The instructions has been updated, so you can follow either one of the method.
-This has caused our commits in the past day to jump. But now we have completed all the required element.
+This has caused our commits in the past day to jump, but that was just all the little refining changes we made to our readme.md that we had to make as we were never told exactly what to do until now! But now we have completed all the required element.
